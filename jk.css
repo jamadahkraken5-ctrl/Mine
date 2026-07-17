@@ -1,0 +1,105 @@
+button:hover{
+  animation:jellywobble;
+}
+body{
+  background-color: orange; 
+  animation: 5s spin ease infinite;
+}
+.h{
+  color: red;
+  background-color: yellow;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  width: 20px;
+  align-self: center;
+  font-family: Verdana;
+  margin: auto;
+}
+.box{
+  color: blue;
+  background-color: blue;
+  padding: 25px;
+  top: 5px;
+  border: 10px solid black;
+  box-shadow: 15px 15px 15px lightgreen;
+  border-top-right-radius: 15px;
+  border-top-left-radius: 15px;
+}
+.op{
+  background-color: random;
+  color: red;
+  margin: auto;
+  padding: 10px;
+  border: 2px solid blue;
+  box-shadow: 0px 0px 15px white;
+  position: auto;
+  left: auto;
+  right: 5px;
+}
+.hon{
+  color: lime;
+}
+.ghj{
+  color: green;
+  background-color: red;
+  border: 5px solid blue;
+  margin: 10px;
+  display: flex;
+  align-content: right;
+  padding: 5px;
+}
+.gh{
+  color: yellow;
+  background-color: yellow;
+  display: flex;
+  align-content: center;
+} 
+select{
+  appearance: base-select;
+  background-color: blue; 
+} 
+::picker(select){
+  appearance: base-select;
+  border-radius: .25em;
+  background-color: purple;
+  animation: 5s spin infinite;
+}
+select::picker-icon{
+  font-size: .5rem;
+  background-color: black;
+  border: 1px solid yellow;
+  padding: 1rem;
+  border-radius: 50%;
+  width: 50px;
+  text-align: center;
+  transition: 150ms ease;
+  content: "<--here-->";
+  align-content: center;
+}
+select:open::picker-icon{
+  rotate: 180deg;
+}
+select option{
+  padding: .26em;
+}
+select option:checked{
+  background-image: var(--line-color);
+}
+select option::checkmark{
+  color: cyan;
+  content: "Pick";
+  text-align: center;
+  align-content: center;
+}
+select selectedcontent{
+  color: red;
+  padding: 25px;
+}
+.io{
+  align-content: center;
+  background-color: cyan;
+  display: grid;
+  justify-content: center;
+  
+}
